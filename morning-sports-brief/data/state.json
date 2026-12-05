@@ -1,5 +1,5 @@
 {
-  "edition_number": 18,
+  "edition_number": 19,
   "used_fact_ids": [
     "fact-01",
     "fact-02",
@@ -15,7 +15,8 @@
     "fact-12",
     "fact-13",
     "fact-14",
-    "fact-15"
+    "fact-15",
+    "fact-16"
   ],
-  "last_edition_date": "2026-12-04"
+  "last_edition_date": "2026-12-05"
 }
